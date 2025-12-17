@@ -1,0 +1,12 @@
+[
+    {
+        "id": 1,
+        "title": "Study Data Structures",
+        "completed": false
+    },
+    {
+        "id": 2,
+        "title": "Finish Todo App",
+        "completed": true
+    }
+]
